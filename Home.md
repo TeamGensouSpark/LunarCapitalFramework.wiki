@@ -40,3 +40,6 @@ https://mirrors.huaweicloud.com/python/3.10.11/python-3.10.11.exe
 
 直接打开PowerShell，运行`.\lunar.ps1`就可以享受cli工具了
 
+## Cli工具说明
+
+以前没有配置过环境直接选择**一键配置**即可，其他功能自行探索
